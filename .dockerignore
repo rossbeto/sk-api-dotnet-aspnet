@@ -1,0 +1,8 @@
+.git
+.sim
+infra
+**/bin
+**/obj
+tests
+contract
+*.md

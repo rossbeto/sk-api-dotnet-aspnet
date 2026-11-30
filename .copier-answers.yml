@@ -1,0 +1,14 @@
+# Changes here will be overwritten by Copier; never edit this file by hand (use `sk update`).
+_commit: 9c4d2d9
+_src_path: /home/administrator/Documents/code/prj_skeleton
+author: the sk-api-dotnet-aspnet authors
+aws_region: eu-north-1
+description: 'sk-api-dotnet-aspnet: generated from the skeletons catalog'
+github_repository: OWNER/sk-api-dotnet-aspnet
+licence: MIT
+package_name: sk_api_dotnet_aspnet
+port_base: 13500
+project_name: sk-api-dotnet-aspnet
+project_slug: sk-api-dotnet-aspnet
+template: api-dotnet-aspnet
+

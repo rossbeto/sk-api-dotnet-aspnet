@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <RootNamespace>SkApiDotnetAspnet.Api</RootNamespace>
+    <AssemblyName>SkApiDotnetAspnet.Api</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" PrivateAssets="all" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="SkApiDotnetAspnet.Api.Tests" />
+    <InternalsVisibleTo Include="SkApiDotnetAspnet.Api.IntegrationTests" />
+  </ItemGroup>
+</Project>
